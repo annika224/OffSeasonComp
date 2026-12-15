@@ -1,42 +1,19 @@
+// Copyright (c) FIRST and other WPILib contributors.
+// Open Source Software; you can modify and/or share it under the terms of
+// the WPILib BSD license file in the root directory of this project.
+
 package frc.robot;
 
-import edu.wpi.first.wpilibj.XboxController.Axis;
-import edu.wpi.first.wpilibj.XboxController.Button;
-
-
-public class Constants {
-
-  public static final class ControllerConstants {
-    public static final int k_driverControllerPort = 0; // Driver
-    public static final int k_operatorControllerPort = 1; // Operator
-
-    public static final int k_rightTrigger = Axis.kRightTrigger.value; // Intake on driver controller and shooter on operator controller
-    public static final int k_leftTrigger = Axis.kLeftTrigger.value; // Belt + roller floor on driver controller
-    public static final int k_rightBumper = Button.kRightBumper.value; // Flipout on driver controller
-    public static final int k_leftBumper = Button.kLeftBumper.value; // Flipin on driver controller 
-    
-    public static final int k_A = Button.kA.value;
-    public static final int k_B = Button.kB.value;
-    public static final int k_X = Button.kX.value; //reverse intake on operator controller
-    public static final int k_Y = Button.kY.value;
-
-    public static final int k_Start = Button.kStart.value; //reset NavX on driver
-    public static final int k_Back = Button.kBack.value; //X-Wheels on operator controller
-  
-    
+/**
+ * The Constants class provides a convenient place for teams to hold robot-wide numerical or boolean
+ * constants. This class should not be used for any other purpose. All constants should be declared
+ * globally (i.e. public static). Do not put anything functional in this class.
+ *
+ * <p>It is advised to statically import this class (or one of its inner classes) wherever the
+ * constants are needed, to reduce verbosity.
+ */
+public final class Constants {
+  public static class OperatorConstants {
+    public static final int kDriverControllerPort = 0;
   }
-
-  public static final class ShooterConstants {
-    public static final double k_shooterSpeed = 0.65;
-
-  }
-
-  public static final class MotorIDConstants {
-    //left shooter
-    public static final int k_leftshooterKrakenID = 20;
-    public static final int k_rightshooterKrakenID = 21;
-    
-
-  }
-
-}  
+}
